@@ -1,0 +1,1 @@
+{"actorSpecification":1,"properties":{"dataset":{"description":"One item per input URL: contacts, tech stack, signals and outreach score, or an error row explaining why that URL could not be enriched.","template":"{{links.apiDefaultDatasetUrl}}/items","title":"Enriched leads dataset","type":"string"}},"title":"Website Lead Enricher output"}

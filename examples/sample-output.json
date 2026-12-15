@@ -1,0 +1,95 @@
+[
+  {
+    "inputUrl": "https://acmedental.example.in",
+    "status": "success",
+    "error": null,
+    "domain": "acmedental.example.in",
+    "finalUrl": "https://acmedental.example.in/",
+    "isHttps": true,
+    "title": "Acme Dental Studio — Implants & Braces in Pune",
+    "metaDescription": "Acme Dental Studio offers implants, braces and whitening in Pune.",
+    "ogTitle": "Acme Dental Studio",
+    "ogDescription": null,
+    "language": "en",
+    "businessName": "Acme Dental Studio",
+    "emails": [
+      {
+        "email": "sales@acmedental.example.in",
+        "roleBased": true,
+        "source": "mailto"
+      },
+      {
+        "email": "support@acmedental.example.in",
+        "roleBased": true,
+        "source": "obfuscated-text"
+      }
+    ],
+    "emailAddresses": [
+      "sales@acmedental.example.in",
+      "support@acmedental.example.in"
+    ],
+    "phones": [
+      {
+        "phone": "+919822012345",
+        "digits": "919822012345",
+        "source": "tel-link"
+      }
+    ],
+    "phoneNumbers": [
+      "+919822012345"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/acme-dental",
+      "instagram": "https://www.instagram.com/acmedental",
+      "whatsapp": "https://wa.me/919822012345"
+    },
+    "techStack": [
+      "WordPress",
+      "WooCommerce",
+      "Google Analytics",
+      "Meta Pixel",
+      "Nginx"
+    ],
+    "schemaOrg": [
+      {
+        "type": "LocalBusiness",
+        "name": "Acme Dental Studio",
+        "email": "hello@acmedental.example.in",
+        "telephone": "+91 98220 12345",
+        "address": "12 MG Road, Pune, MH, 411001, IN",
+        "sameAs": [
+          "https://www.instagram.com/acmedental"
+        ]
+      }
+    ],
+    "address": "12 MG Road, Pune, MH, 411001, IN",
+    "contactPageUrl": "https://acmedental.example.in/contact-us",
+    "aboutPageUrl": "https://acmedental.example.in/about",
+    "pricingPageUrl": "https://acmedental.example.in/pricing",
+    "careersPageUrl": "https://acmedental.example.in/careers",
+    "blogUrl": "https://acmedental.example.in/blog",
+    "signals": {
+      "hasContactEmail": true,
+      "hasPhone": true,
+      "hasWhatsApp": true,
+      "hasLiveChat": false,
+      "hasAnalytics": true,
+      "hasAdsPixel": true,
+      "hasEcommerce": true,
+      "hiringSignal": true
+    },
+    "outreachScore": 100,
+    "scoreReasons": [
+      "public contact email found",
+      "public phone number found",
+      "WhatsApp contact link",
+      "social profiles linked",
+      "dedicated contact page",
+      "HTTPS enabled",
+      "analytics/ads tracking installed (marketing-active)",
+      "e-commerce or payments detected",
+      "structured business data (schema.org)",
+      "careers page (possible hiring/growth signal)"
+    ]
+  }
+]
