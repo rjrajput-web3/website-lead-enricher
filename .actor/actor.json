@@ -8,5 +8,8 @@
     "environmentVariables": {},
     "dockerfile": "../Dockerfile",
     "input": "./input_schema.json",
-    "datasetSchema": "./dataset_schema.json"
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    }
 }
