@@ -1,1 +1,41 @@
-{"actorSpecification":1,"fields":{"businessName":{"title":"Business name","type":"string"},"domain":{"title":"Domain","type":"string"},"emailAddresses":{"title":"Emails","type":"array"},"error":{"title":"Error","type":"string"},"inputUrl":{"title":"Input URL","type":"string"},"outreachScore":{"title":"Outreach score (0-100)","type":"number"},"phoneNumbers":{"title":"Phones","type":"array"},"socials":{"title":"Social links","type":"object"},"status":{"title":"Status","type":"string"},"techStack":{"title":"Tech stack","type":"array"},"title":{"title":"Page title","type":"string"}},"views":{"overview":{"display":{"component":"table","properties":{"businessName":{"format":"text","label":"Business"},"domain":{"format":"text","label":"Domain"},"emailAddresses":{"format":"array","label":"Emails"},"error":{"format":"text","label":"Error"},"outreachScore":{"format":"number","label":"Score"},"phoneNumbers":{"format":"array","label":"Phones"},"status":{"format":"text","label":"Status"},"techStack":{"format":"array","label":"Tech stack"}}},"title":"Lead overview","transformation":{"fields":["domain","businessName","status","emailAddresses","phoneNumbers","techStack","outreachScore","error"]}}}}
+{
+    "actorDatasetSchemaVersion": 1,
+    "title": "Enriched leads",
+    "fields": {
+        "title": "Enriched lead",
+        "type": "object",
+        "properties": {
+            "domain": { "title": "Domain", "type": "string" },
+            "url": { "title": "Website URL", "type": "string" },
+            "businessName": { "title": "Business name", "type": "string" },
+            "emailAddresses": { "title": "Emails", "type": "array" },
+            "phoneNumbers": { "title": "Phone numbers", "type": "array" },
+            "socialProfiles": { "title": "Social profiles", "type": "array" },
+            "techStack": { "title": "Tech signals", "type": "array" },
+            "hasContactPage": { "title": "Has contact page", "type": "boolean" },
+            "outreachScore": { "title": "Outreach score", "type": "number" },
+            "error": { "title": "Error", "type": "string" }
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Lead overview",
+            "transformation": {
+                "fields": ["domain", "businessName", "emailAddresses", "phoneNumbers", "socialProfiles", "techStack", "outreachScore", "error"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "domain": { "label": "Domain", "format": "text" },
+                    "businessName": { "label": "Business name", "format": "text" },
+                    "emailAddresses": { "label": "Emails", "format": "array" },
+                    "phoneNumbers": { "label": "Phone numbers", "format": "array" },
+                    "socialProfiles": { "label": "Social profiles", "format": "array" },
+                    "techStack": { "label": "Tech signals", "format": "array" },
+                    "outreachScore": { "label": "Outreach score", "format": "number" },
+                    "error": { "label": "Error", "format": "text" }
+                }
+            }
+        }
+    }
+}
