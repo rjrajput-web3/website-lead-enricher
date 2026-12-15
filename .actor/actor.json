@@ -1,15 +1,15 @@
 {
-    "actorSpecification": 1,
-    "name": "website-lead-enricher",
-    "title": "Website Lead Enricher",
-    "description": "Enrich a list of company websites into outreach-ready B2B leads: contacts, emails, socials, tech signals.",
-    "version": "0.1",
-    "buildTag": "latest",
-    "environmentVariables": {},
-    "dockerfile": "../Dockerfile",
-    "input": "./input_schema.json",
-    "output": "./output_schema.json",
-    "storages": {
-        "dataset": "./dataset_schema.json"
-    }
+  "actorSpecification": 1,
+  "name": "website-lead-enricher",
+  "title": "Website Lead Enricher",
+  "description": "Enrich a list of company websites into outreach-ready B2B leads: contacts, emails, socials, tech signals.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "environmentVariables": {},
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
 }
